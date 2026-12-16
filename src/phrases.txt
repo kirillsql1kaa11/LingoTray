@@ -1,0 +1,124 @@
+I'm on my way.|Я уже в пути.
+I'm running late.|Я опаздываю.
+I'm almost there.|Я почти на месте.
+I'm stuck in traffic.|Я застрял в пробке.
+
+Take your time.|Не торопись.
+Give me a minute.|Дай мне минуту.
+Let's hurry up.|Давай поторопимся.
+Let's take a break.|Давай сделаем перерыв.
+
+It's up to you.|Решать тебе.
+I'm in.|Я участвую.
+I'll think about it.|Я подумаю об этом.
+I've changed my mind.|Я передумал.
+
+What do you mean?|Что ты имеешь в виду?
+How do you know?|Откуда ты знаешь?
+What do you think?|Что ты думаешь?
+How come?|Как так вышло?
+
+I didn't catch that.|Я не расслышал.
+I get it now.|Теперь я понимаю.
+I lost my train of thought.|Я потерял нить мысли.
+I can't remember.|Я не могу вспомнить.
+
+Could you say that again?|Можешь повторить?
+Could you speak more slowly?|Можешь говорить помедленнее?
+Could you write it down?|Можешь это записать?
+Could you spell it?|Можешь произнести по буквам?
+
+I'll call you back.|Я тебе перезвоню.
+I'll keep you posted.|Я буду держать тебя в курсе.
+I'll let you know.|Я дам тебе знать.
+I'll get back to you on that.|Я отвечу тебе по этому поводу позже.
+
+It slipped my mind.|У меня это вылетело из головы.
+It rings a bell.|Звучит знакомо.
+It doesn't matter.|Это неважно.
+It makes sense.|Это логично.
+
+Can I try it on?|Можно это примерить?
+Can I pay by card?|Можно оплатить картой?
+Can I get a receipt?|Можно получить чек?
+Can I return this?|Можно это вернуть?
+
+I'm just looking.|Я просто смотрю.
+I'll take it.|Я это беру.
+It's too pricey.|Это слишком дорого.
+It's a bargain.|Это выгодная покупка.
+
+Could we get the bill?|Можно нам счёт?
+Could we split the bill?|Можем разделить счёт?
+Could we get some water?|Можно нам воды?
+Could we sit outside?|Можно нам сесть на улице?
+
+I'm starving.|Я ужасно голоден.
+I'm full.|Я сыт.
+I'm thirsty.|Я хочу пить.
+I'm exhausted.|Я вымотан.
+
+Let's grab a bite.|Давай перекусим.
+Let's eat out.|Давай поедим в кафе.
+Let's order in.|Давай закажем еду на дом.
+Let's cook from scratch.|Давай приготовим всё с нуля.
+
+Where do I get off?|Где мне выходить?
+Where do I change trains?|Где мне пересесть на другой поезд?
+How far is it?|Далеко ли это?
+How long does it take?|Сколько времени это занимает?
+
+Go straight ahead.|Иди прямо.
+Turn around.|Развернись.
+Take the next left.|На ближайшем повороте сверни налево.
+Cross the street.|Перейди улицу.
+
+I'm working on it.|Я над этим работаю.
+I'm done for today.|На сегодня я закончил.
+I'm tied up right now.|Я сейчас занят.
+I'm off tomorrow.|У меня завтра выходной.
+
+Let's put it off.|Давай отложим это.
+Let's call it a day.|Давай на сегодня закончим.
+Let's go over it.|Давай это разберём.
+Let's start over.|Давай начнём заново.
+
+Can you hear me?|Ты меня слышишь?
+Can you see my screen?|Ты видишь мой экран?
+Can you mute your mic?|Можешь выключить микрофон?
+Can you send me the link?|Можешь прислать мне ссылку?
+
+The Wi-Fi is down.|Wi-Fi не работает.
+My phone is about to die.|У меня сейчас разрядится телефон.
+The app keeps crashing.|Приложение постоянно вылетает.
+The screen is frozen.|Экран завис.
+
+I can't make it.|Я не смогу прийти.
+I'm looking forward to it.|Я жду этого с нетерпением.
+I might drop by.|Я, возможно, загляну.
+I'd rather stay home.|Я бы лучше остался дома.
+
+Are you free tonight?|Ты свободен сегодня вечером?
+What time works for you?|Какое время тебе удобно?
+Where shall we meet?|Где встретимся?
+Are we still on for tomorrow?|На завтра всё в силе?
+
+I'll pick you up.|Я заеду за тобой.
+I'll drop you off.|Я тебя подвезу и высажу.
+I'll walk you home.|Я провожу тебя домой пешком.
+I'll wait outside.|Я подожду на улице.
+
+Hang in there.|Держись.
+Keep it up.|Продолжай в том же духе.
+Get well soon.|Поправляйся скорее.
+Wish me luck.|Пожелай мне удачи.
+
+I owe you one.|Я у тебя в долгу.
+My bad.|Моя ошибка.
+No hard feelings.|Без обид.
+That's a relief.|Какое облегчение!
+
+I'm not used to it.|Я к этому не привык.
+I'm getting the hang of it.|Я понемногу осваиваюсь.
+I'm fed up with it.|Мне это надоело.
+I'm curious about it.|Мне любопытно об этом узнать.
